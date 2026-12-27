@@ -2,7 +2,6 @@
 
 Computer science undergrad at IIIT Lucknow. I build full-stack web systems and applied AI tools, mostly in TypeScript and Python.
 
-#### Selected work
 
 - **[find-x-2026](https://github.com/Rohank3/find-x-2026)** ([live](https://find-x-2026.vercel.app)): Production cryptic hunt platform for IIIT Lucknow's E-Summit, tested live by 200 users during the event with Redis-backed lockouts, serializable team transactions, and SSE leaderboards.
 - **[Chess-HQ](https://github.com/Rohank3/Chess-HQ)** ([live](https://chess-hq.netlify.app)): Real-time multiplayer chess with Socket.IO, server-authoritative move validation, Argon2id auth, and PostgreSQL.
